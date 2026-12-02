@@ -6,39 +6,31 @@
 
 # James Laurenti
 
-I find the signal, then I build something worth keeping.
+I can't leave a thing half-understood. Right now that means Beverly, Massachusetts, where I live, and finding out how far AI can be trusted with work that has to be right.
 
-By trade I'm a Principal PM at Grubhub, currently on retention and Care: keeping
-people's trust, and rebuilding it when something breaks. I came into product
-sideways, through retail. My family runs a liquor store in New Jersey, and my
-first decade of work was building ecommerce for wine and spirits shops.
+### Beverly Meeting Digest
 
-Before tech, Classics at Boston University. Latin and Greek, Ovid, Homer,
-Catullus. Years on dead languages teach you to sit with what doesn't resolve,
-which turns out to be most things worth thinking about.
+A weekly, neutral summary of what Beverly's city boards discussed and decided, published since September 2026. Claude reads the week's recordings and documents and drafts it. I pick the stories, edit every issue and send it. Every sentence about a meeting links to the second of the recording it came from, so readers can hear for themselves what was said.
 
-Lately I build with AI tools, mostly [Claude Code](https://claude.ai/code), to
-close the gap between what I can spec and what I can actually evaluate. Not to
-become an engineer. To get honest about what's real and what's hype.
+Most of the work behind it goes into checking the output.
 
-Two kinds of curiosity drive most of it. How things work: a city's budget, a
-market, broken down until people can act on it. What things mean: memory,
-identity, the things worth paying attention to.
+- **A number check** tests each figure against the recording near its link, and gets tested itself by planting errors on purpose.
+- **A model judge** reviews the claims without numbers. It's scored against my own blind labels, and so far, when we disagree, it's the stricter one.
+- **An edit log** compares each draft with what I published, so the drafts can get better where I keep fixing them.
+- **Versioned prompts and a run log** tie every eval score to the code, prompt and data that produced it.
+- **Residents stay unnamed.** People who speak at public comment are never named in the digest, and the judge is told never to name them either.
 
-### Projects
+[Read the digest →](https://jameslaurenti.com/beverly)
 
-- **[Civic Tools: Beverly](https://jameslaurenti.com/work/beverly)**. My town's
-  budget and development, made legible. A plain-language budget explainer, a
-  find-the-money challenge, and a development map.
-- **[The Crystal and the Salute](https://jameslaurenti.com/work/the-crystal-and-the-salute)**.
-  An essay on Girard, Rilke, and why being understood holds us together.
-- **[jameslaurenti.com](https://github.com/jameslaurenti/jameslaurenti-com)**.
-  The site itself. Next.js, TypeScript, Tailwind.
+### Also here
 
-### Elsewhere
+- **[jameslaurenti-com](https://github.com/jameslaurenti/jameslaurenti-com)**. My site, built with Claude Code in Next.js and TypeScript. The digest issues and the city budget explainers live there.
+- **[beverly-civic](https://github.com/jameslaurenti/beverly-civic)**. An earlier experiment, a chatbot over the city's public record (RAG with Claude Haiku). Archived.
 
-Beverly, Massachusetts. Two daughters who keep my ego correctly sized. Always up
-for a conversation about wine, retention, or why the Ferrari pit wall keeps
-costing Charles races.
+### Me
+
+By trade I'm a Principal PM at Grubhub, seven and a half years in across four teams. Before that, a decade building ecommerce for wine and spirits retailers, and before that, Classics at Boston University. I build with Claude Code to close the gap between what I can spec and what I can actually evaluate, and to get honest about what's real and what's hype.
+
+Two daughters keep my ego correctly sized. Always up for a conversation about local government, live music, or whatever rabbit hole you've been down lately.
 
 [jameslaurenti.com](https://jameslaurenti.com)

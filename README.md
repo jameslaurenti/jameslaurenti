@@ -6,7 +6,7 @@
 
 # James Laurenti
 
-I can't leave a thing half-understood. Right now that means Beverly, Massachusetts, where I live, and finding out how far AI can be trusted with work that has to be right.
+I can't leave a thing half-understood. Right now that curiosity is pointed at how my city of Beverly, MA civically functions and finding out how far AI can be trusted with work that has to be right.
 
 ### Beverly Meeting Digest
 

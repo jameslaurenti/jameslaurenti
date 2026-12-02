@@ -20,7 +20,7 @@ Most of the work behind it goes into checking the output.
 - **Versioned prompts and a run log** tie every eval score to the code, prompt and data that produced it.
 - **Residents stay unnamed.** People who speak at public comment are never named in the digest, and the judge is told never to name them either.
 
-[Read the digest →](https://jameslaurenti.com/beverly)
+[Read the digest](https://jameslaurenti.com/beverly) · [See how it's built](https://github.com/jameslaurenti/beverly-meeting-digest)
 
 ### Also here
 

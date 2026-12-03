@@ -14,7 +14,7 @@ Most of the work behind it goes into checking the output.
 - Versioned prompts and a run log tie every eval score to the code, prompt and data that produced it.
 - Residents stay unnamed. People who speak at public comment are never named in the digest, and the judge checks for names too.
 
-[Read the digest]([#](https://www.jameslaurenti.com/beverly/digest)) · [See how it's built]([#](https://github.com/jameslaurenti/beverly-meeting-digest?tab=readme-ov-file))
+[Read the digest](https://www.jameslaurenti.com/beverly/digest) · [See how it's built](https://github.com/jameslaurenti/beverly-meeting-digest?tab=readme-ov-file)
 
 ## Also here
 

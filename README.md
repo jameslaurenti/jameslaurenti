@@ -24,7 +24,6 @@ Most of the work behind it goes into checking the output.
 
 ### Also here
 
-- **[jameslaurenti-com](https://github.com/jameslaurenti/jameslaurenti-com)**. My site, built with Claude Code in Next.js and TypeScript. The digest issues and the city budget explainers live there.
 - **[beverly-civic](https://github.com/jameslaurenti/beverly-civic)**. An earlier experiment, a chatbot over the city's public record (RAG with Claude Haiku). Archived.
 
 ### Me
